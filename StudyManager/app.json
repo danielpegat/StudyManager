@@ -28,6 +28,18 @@
     "plugins": [
       "expo-font",
       "expo-web-browser"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "21927602-8faf-4126-a220-796d9db20d98"
+      }
+    },
+    "owner": "danielpegat",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/21927602-8faf-4126-a220-796d9db20d98"
+    }
   }
 }
